@@ -8,7 +8,7 @@ Not affiliated with ASUS.
 
 ROGKeyReset requires Windows 10 or 11, the .NET 10 Desktop Runtime, and an ASUS keyboard configured in Armoury Crate. Elevated rights are not required.
 
-Place `ROGKeyReset.exe` in a writable folder, as the program saves `settings.json` alongside it.
+Download `ROGKeyReset.exe` from the [latest release](../../releases/latest) and place it in a writable folder, as the program saves `settings.json` alongside it.
 
 Connect your keyboard, run the program, select the keyboard to watch, and click OK. If you switch between USB, a wireless dongle, and Bluetooth, select the keyboard again in Settings.
 

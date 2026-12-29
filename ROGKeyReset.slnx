@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/ROGKeyReset.csproj" />
+  <Project Path="tests/ROGKeyReset.Tests.csproj" />
+</Solution>
